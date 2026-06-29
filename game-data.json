@@ -1,0 +1,29 @@
+{
+  "questions": [
+    { "id": 1,  "phrase": "We believe in the relentless pull of the water" },
+    { "id": 2,  "phrase": "For us, paddling is more than a sport; it's a rhythm in our veins" },
+    { "id": 3,  "phrase": "A shared language spoken through every stroke" },
+    { "id": 4,  "phrase": "This is for the early risers chasing the sunrise on the harbour" },
+    { "id": 5,  "phrase": "For the dedicated who embrace the grind" },
+    { "id": 6,  "phrase": "And the spirited souls who find joy in every splash" },
+    { "id": 7,  "phrase": "We are not just a club; we are a force forged by connection" },
+    { "id": 8,  "phrase": "Long and Strong Together" },
+    { "id": 9,  "phrase": "We champion high fives and good vibes" },
+    { "id": 10, "phrase": "Because true strength lives in our unwavering support" },
+    { "id": 11, "phrase": "We are here to make waves" },
+    { "id": 12, "phrase": "Pushing boundaries to sharpen our edge" },
+    { "id": 13, "phrase": "Bluefins is the home for the passionate" },
+    { "id": 14, "phrase": "Where fire meets focus" },
+    { "id": 15, "phrase": "Your drive, our shared ambition" },
+    { "id": 16, "phrase": "We believe in power through connection" },
+    { "id": 17, "phrase": "With the water, with each other, and with our community" },
+    { "id": 18, "phrase": "Where potential meets no limits" },
+    { "id": 19, "phrase": "Where the joy matches the drumbeat" },
+    { "id": 20, "phrase": "This is where our passion burns brightest" }
+  ],
+  "names": [
+    "Brian", "Daniel", "Darren", "Gi", "Gina", "Hannah", "Harry", "Ingrid",
+    "Jess", "Jodie", "Joe", "Kenny", "Li-ray", "Lorraine", "Lu", "Marc",
+    "Mercede", "Oscar", "Ray Seeto", "Ray Tai"
+  ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bluefins — Guess the Voice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <h1>🐟 Bluefins — Guess the Voice</h1>
+      <p class="tagline">Listen to each clip and guess which Bluefin is speaking.</p>
+    </header>
+
+    <!-- Step 1: name entry -->
+    <section id="start" class="card">
+      <label for="player">Your name</label>
+      <input id="player" type="text" placeholder="e.g. Sam" autocomplete="name" />
+      <button id="begin" class="btn primary">Start playing</button>
+    </section>
+
+    <!-- Step 2: the quiz -->
+    <form id="quiz" class="hidden"></form>
+    <div id="quiz-actions" class="hidden">
+      <button id="submit" class="btn primary">Submit my answers</button>
+      <p id="progress" class="progress"></p>
+    </div>
+
+    <!-- Step 3: result -->
+    <section id="result" class="card hidden"></section>
+
+    <p id="status" class="status" aria-live="polite"></p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

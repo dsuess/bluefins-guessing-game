@@ -1,0 +1,12 @@
+# Large source media — not needed for the published site
+*.mp4
+raw.m4a
+
+# Tooling / scratch
+transcribe_align.py
+.DS_Store
+
+# Raw source data containing the id -> name answers. The game doesn't score, so
+# these aren't needed by the site; keep them out so the answers aren't published.
+data.json
+phrases.json
